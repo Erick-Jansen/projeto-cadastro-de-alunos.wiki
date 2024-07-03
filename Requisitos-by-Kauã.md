@@ -10,7 +10,7 @@ Thanks goes to these wonderful people
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="http://donavon.com"><img src="https://avatars0.githubusercontent.com/u/887639?v=3?s=100" width="100px;" alt="Donavon West"/><br /><sub><b>Donavon West</b></sub></a><br /><a href="https://github.com/codesandbox/codesandbox-client/commits?author=donavon" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://donavon.com"><img src="https://th.bing.com/th/id/OIP.VJWfv0EJsRQMAxfDv3O43wHaEK?rs=1&pid=ImgDetMain" width="100px;" alt="Nobru Apelão"/><br /><sub><b>Nobru Apelão</b></sub></a><br /><a href="https://github.com/codesandbox/codesandbox-client/commits?author=donavon" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
