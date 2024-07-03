@@ -1,7 +1,7 @@
 
 ## Contributors ✨
 
-Thanks goes to these wonderful people
+Obrigado por ver esse povo tão bonito!
 ([emoji key](https://github.com/all-contributors/all-contributors#emoji-key)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
