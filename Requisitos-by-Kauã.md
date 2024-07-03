@@ -17,34 +17,24 @@ A proposta é de criar um sistema deinformação, que colete os seguintes dados:
 
 ### Backend
 
-<1. Cadastrar Aluno
-<Menu Principal: 
+Menu Principal: 
 
-1. Cadastrar Aluno
-2. Consultar Aluno
-3. Excluir Aluno  
-4. Sair
-Digite sua opção: 
- -->>
+ '1'. Cadastrar Aluno
+ 2. Consultar Aluno
+ 3. Excluir Aluno  
+ 4. Sair
+ Digite sua opção: 
+ -->
 
-
-- Segurança com validação de dados, autenticação e autorização de acesso:
-  - Caso de uso: Efetuar login
-  - [IN] O usuário anônimo informa seu email e senha
-  - [OUT] O sistema informa um token válido
-
-- Validação de dados
-  - Erro para Texto vazio. O sistema apresenta uma mensagem de que não é permitido texto vazio na avaliação.
 
 ### Frontend
 
-- Ao acessar a rota raiz do app, deverá aparecer uma tela de login.
-- Ao fazer login com sucesso, o usuário deverá ser redirecionado para a rota /movies que corresponde à tela de listagem de filmes.
-- Durante todo o tempo em que o usuário estiver logado, deverá aparecer na barra de navegação um botão "Sair" que deverá realizar o logout do usuário e redirecioná-lo para a tela de login.
-- A tela de listagem de filmes deve exibir apenas um título, e dois links para os detalhes dos filmes de código 1 e 2 respectivamente.
-
-- Ao acessar o app, deve ser exibido o menu.
-- Ao acessar cada botão do menu deve levar a uma nova página, respectiva a sua função.
+- Menu de Ações do APP:
+  - Cadastrar ALuno
+  - Consultar ALuno
+  - Excluir Aluno
+  - Listar Alunos
+  - Sair
 
 
 
