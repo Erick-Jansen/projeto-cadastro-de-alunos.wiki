@@ -2,22 +2,31 @@
 
 A proposta é de criar um sistema deinformação, que colete os seguintes dados:
 
-* nome,
-* sexo,
-* endereço,
-* cidade,
-* estado,
-* CEP,
-* telefone,
-* data de nascimento,
-* RG,
-* nome do pai,
-* nome da mãe
-* grau de escolaridade
+* Nome do Aluno
+* Responsável
+* RG do aluno
+* Estado
+* Cidade
+* Rua
+* Endereço
+* Num. Celular
+* Num. Celular Emergência
+* Grau de Escolaridade
 
 > O programa deve receber esses dados, editar esses dados, atualizar esses dados e deletar esses dados.
 
 ### Backend
+
+<1. Cadastrar Aluno
+<Menu Principal: 
+
+1. Cadastrar Aluno
+2. Consultar Aluno
+3. Excluir Aluno  
+4. Sair
+Digite sua opção: 
+ -->>
+
 
 - Segurança com validação de dados, autenticação e autorização de acesso:
   - Caso de uso: Efetuar login
@@ -25,9 +34,7 @@ A proposta é de criar um sistema deinformação, que colete os seguintes dados:
   - [OUT] O sistema informa um token válido
 
 - Validação de dados
-  - Erro para Texto vazio. O sistema apresenta uma mensagem de que não é permitido texto vazio na avaliação
-
-- Testes automatizados;
+  - Erro para Texto vazio. O sistema apresenta uma mensagem de que não é permitido texto vazio na avaliação.
 
 ### Frontend
 
@@ -36,6 +43,8 @@ A proposta é de criar um sistema deinformação, que colete os seguintes dados:
 - Durante todo o tempo em que o usuário estiver logado, deverá aparecer na barra de navegação um botão "Sair" que deverá realizar o logout do usuário e redirecioná-lo para a tela de login.
 - A tela de listagem de filmes deve exibir apenas um título, e dois links para os detalhes dos filmes de código 1 e 2 respectivamente.
 
+- Ao acessar o app, deve ser exibido o menu.
+- Ao acessar cada botão do menu deve levar a uma nova página, respectiva a sua função.
 
 
 
@@ -61,4 +70,3 @@ Você pode encontrar a documentação no README.md ou no site:
 <a href="jocile.com"><img src="https://avatars.githubusercontent.com/u/45495068?v=4?s=400" width="120"/></a>
 
 Obrigado para [Jocile Serra](https://jocile.com/Bem-vindo) por nos ajudar nessa trilha no conhecimento nas novas tecnologias.
-
