@@ -17,14 +17,14 @@ A proposta é de criar um sistema deinformação, que colete os seguintes dados:
 
 ### Backend
 
-Menu Principal: 
+`Menu Principal: 
 
- '1'. Cadastrar Aluno
+ 1. Cadastrar Aluno
  2. Consultar Aluno
  3. Excluir Aluno  
  4. Sair
  Digite sua opção: 
- -->
+ -->´
 
 
 ### Frontend
